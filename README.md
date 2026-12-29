@@ -52,6 +52,17 @@ I enjoy going one layer deeper than the framework. When I build a feature, I wan
 
 I prefer projects where the interesting part is not just the UI, but the **system behind the product**.
 
+### 🎬 [NJ Studio](https://github.com/nikhiljangid120/nj-studio) (Open Source · MIT)
+
+[![CI](https://github.com/nikhiljangid120/nj-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/nikhiljangid120/nj-studio/actions/workflows/ci.yml)
+[![Contributors](https://img.shields.io/github/contributors/nikhiljangid120/nj-studio?color=orange)](https://github.com/nikhiljangid120/nj-studio/graphs/contributors)
+[![Good First Issues](https://img.shields.io/github/issues/nikhiljangid120/nj-studio/good%20first%20issue?color=7057ff&label=good%20first%20issues)](https://github.com/nikhiljangid120/nj-studio/labels/good%20first%20issue)
+
+**NJ Studio** is an open-source vertical video and interactive product-tour engine built with **Remotion, OpenGL, FFmpeg, Whisper, and 15 agent skills**. Includes a runnable 10-second demo with timed stereo SFX, word-aligned captions, and automated render QA.
+
+- **8 external contributors merged** and open `good first issue`s ready to pick up
+- **Star or contribute:** [github.com/nikhiljangid120/nj-studio](https://github.com/nikhiljangid120/nj-studio)
+
 ### ✈️ Flyeng Career
 
 **Flyeng Career** is an AI-powered career guidance and placement-preparation platform I built for students navigating software careers.
