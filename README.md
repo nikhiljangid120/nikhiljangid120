@@ -43,7 +43,7 @@ I enjoy going one layer deeper than the framework. When I build a feature, I wan
 | | |
 |---|---|
 | 🎓 **Education** | B.Tech CSE · 2026 · CGPA 8.48 |
-| 💼 **Recent Experience** | Gravity · Software Engineering Intern |
+| 💼 **Current Role** | Gravity · Software Engineering Intern |
 | 🧠 **Problem Solving** | 400+ DSA problems in C++ |
 | 🏗️ **Build Focus** | Backend · AI Systems · Full-Stack · Developer Tools |
 | 📍 **Based in** | Jaipur, Rajasthan, India |
@@ -153,7 +153,7 @@ The goal was to make resume creation a structured engineering workflow rather th
 
 ### Gravity · Software Engineering Intern
 
-`Jun 2026 - Aug 2026 · Jaipur, India`
+`Current · Jaipur, India`
 
 Worked with **NestJS, TypeORM, PostgreSQL, JWT, Docker, background processing, and RAG systems**, contributing to backend APIs, transactional workflows, document ingestion, embeddings, and vector retrieval.
 
