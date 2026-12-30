@@ -12,6 +12,7 @@
 <a href="https://www.nikhiljangid.tech/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="https://www.linkedin.com/in/nikhil-jangid-b84360264/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://leetcode.com/nikhiljangid120/"><img src="https://img.shields.io/badge/LeetCode-400%2B-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
+<a href="https://x.com/JangidJohny"><img src="https://img.shields.io/badge/X-@JangidJohny-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
 <a href="mailto:nikhiljangid343@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
@@ -20,6 +21,7 @@
 <img src="https://img.shields.io/badge/CGPA-8.48-16A34A?style=flat-square" />
 <img src="https://img.shields.io/badge/DSA-400%2B%20in%20C%2B%2B-F59E0B?style=flat-square" />
 <img src="https://img.shields.io/badge/GitHub-4500%2B%20contributions-181717?style=flat-square&logo=github" />
+<img src="https://img.shields.io/badge/Merged%20External%20PRs-24%2B-8B5CF6?style=flat-square&logo=git&logoColor=white" />
 </p>
 
 </div>
@@ -52,16 +54,40 @@ I enjoy going one layer deeper than the framework. When I build a feature, I wan
 
 I prefer projects where the interesting part is not just the UI, but the **system behind the product**.
 
-### 🎬 [NJ Studio](https://github.com/nikhiljangid120/nj-studio) (Open Source · MIT)
+### 🎬 [NJ Studio v1.1.0](https://github.com/nikhiljangid120/nj-studio) (Open Source · MIT)
 
+[![Release](https://img.shields.io/github/v/release/nikhiljangid120/nj-studio?color=00E5FF)](https://github.com/nikhiljangid120/nj-studio/releases/latest)
 [![CI](https://github.com/nikhiljangid120/nj-studio/actions/workflows/ci.yml/badge.svg)](https://github.com/nikhiljangid120/nj-studio/actions/workflows/ci.yml)
+[![Skills](https://img.shields.io/badge/agent_skills-16-purple.svg)](https://github.com/nikhiljangid120/nj-studio/blob/main/skills/README.md)
 [![Contributors](https://img.shields.io/github/contributors/nikhiljangid120/nj-studio?color=orange)](https://github.com/nikhiljangid120/nj-studio/graphs/contributors)
-[![Good First Issues](https://img.shields.io/github/issues/nikhiljangid120/nj-studio/good%20first%20issue?color=7057ff&label=good%20first%20issues)](https://github.com/nikhiljangid120/nj-studio/labels/good%20first%20issue)
+[![Stars](https://img.shields.io/github/stars/nikhiljangid120/nj-studio?style=social)](https://github.com/nikhiljangid120/nj-studio)
 
-**NJ Studio** is an open-source vertical video and interactive product-tour engine built with **Remotion, OpenGL, FFmpeg, Whisper, and 15 agent skills**. Includes a runnable 10-second demo with timed stereo SFX, word-aligned captions, and automated render QA.
+**NJ Studio** gives Claude Code and Codex **16 MIT-licensed agent skills** to build vertical Shorts, motion graphics, and product tours from code with **Remotion, Three.js, FFmpeg, Whisper word-aligned captions, Playwright captures, and EBU R128 (`-14 LUFS`) audio mastering**.
 
-- **8 external contributors merged** and open `good first issue`s ready to pick up
-- **Star or contribute:** [github.com/nikhiljangid120/nj-studio](https://github.com/nikhiljangid120/nj-studio)
+```sh
+npx skills add nikhiljangid120/nj-studio
+```
+
+- Includes an interactive zero-dependency [60fps Phrasing & Timing Sandbox](https://github.com/nikhiljangid120/nj-studio/blob/main/docs/phrasing-sandbox.html), Claude Code + Codex plugin manifests, and **10 external contributors merged**
+- Open `good first issue`s waiting for PRs: [Browse issues](https://github.com/nikhiljangid120/nj-studio/labels/good%20first%20issue)
+- If NJ Studio saves you editing time, [star the repo](https://github.com/nikhiljangid120/nj-studio)
+
+---
+
+### 🔀 [claude-switch](https://github.com/nikhiljangid120/claude-switch) (Open Source · MIT)
+
+[![CI](https://github.com/nikhiljangid120/claude-switch/actions/workflows/ci.yml/badge.svg)](https://github.com/nikhiljangid120/claude-switch/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://github.com/nikhiljangid120/claude-switch/blob/main/LICENSE)
+
+Zero-dependency Node.js 18+ CLI for switching between local work, personal, and consulting Claude Code / Desktop config profiles (`save`, `use`, `list`, `current`, `remove`). 100% local, zero telemetry. Built in response to community demand on `anthropics/claude-code#18435` (+1,285 upvotes).
+
+---
+
+### 🌍 Open Source Contributions
+
+**24+ merged external PRs** across developer tools, video pipelines, and systems repos, including **10 merged PRs in `DiegoCraft26/blood-bindgen`**, `Huanshere/VideoLingo#635`, and `ishaanvaish06/Zorv#128`. Active PRs under review in `pallets-eco/flask-admin` (6k+ stars), `TriliumNext/Trilium` (39k+ stars), `browserbase/stagehand` (YC W24), `graphistry/pygraphistry`, `nickgnd/tmux-mcp`, `shixiaozhong/VeloFiles`, and `sudheervallandas/predict-then-compile`.
+
+---
 
 ### ✈️ Flyeng Career
 
