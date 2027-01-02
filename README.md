@@ -4,7 +4,7 @@
 
 <br/>
 
-<a href="https://readme-typing-svg.demolab.com/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=760&lines=Software+Engineer+%C2%B7+Backend+%C2%B7+AI+Systems;53+Merged+OSS+PRs+Across+Rust%2C+Go%2C+TS+%26+Python;Creator+of+NJ+Studio+(MIT+%C2%B7+15%2B+Contributors);Understand+%E2%86%92+Build+%E2%86%92+Measure+%E2%86%92+Improve" alt="Typing introduction" /></a>
+<a href="https://readme-typing-svg.demolab.com/"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=2563EB&center=true&vCenter=true&width=760&lines=Software+Engineer+%C2%B7+Backend+%C2%B7+AI+Systems;55+Merged+OSS+PRs+Across+Rust%2C+Go%2C+TS+%26+Python;Creator+of+NJ+Studio+(MIT+%C2%B7+15%2B+Contributors);Understand+%E2%86%92+Build+%E2%86%92+Measure+%E2%86%92+Improve" alt="Typing introduction" /></a>
 
 <br/>
 
@@ -17,7 +17,7 @@
 </p>
 
 <p>
-<img src="https://img.shields.io/badge/Merged%20External%20PRs-53%2B-8B5CF6?style=flat-square&logo=git&logoColor=white" alt="Merged External PRs" />
+<img src="https://img.shields.io/badge/Merged%20External%20PRs-55%2B-8B5CF6?style=flat-square&logo=git&logoColor=white" alt="Merged External PRs" />
 <img src="https://img.shields.io/badge/NJ%20Studio-15%2B%20Contributors-00B4D8?style=flat-square&logo=github&logoColor=white" alt="NJ Studio Contributors" />
 <img src="https://img.shields.io/badge/GitHub-4500%2B%20contributions-181717?style=flat-square&logo=github" alt="GitHub Contributions" />
 <img src="https://img.shields.io/badge/DSA-400%2B%20in%20C%2B%2B-F59E0B?style=flat-square" alt="DSA" />
@@ -40,7 +40,7 @@ I build across **backend systems, AI/agent tooling, full-stack products, open-so
 |---|---|
 | **Role** | Gravity · Software Engineering Intern |
 | **Education** | B.Tech CSE · 2026 · CGPA 8.48 |
-| **Open Source** | 53+ merged external PRs · Rust, Go, TypeScript, Python/MCP |
+| **Open Source** | 55+ merged external PRs · Rust, Go, TypeScript, Python/MCP |
 | **Flagship OSS** | [NJ Studio v1.1.0](https://github.com/nikhiljangid120/nj-studio) (MIT · 16 agent skills · 15+ contributors · 16 forks) |
 | **Problem Solving** | 400+ DSA problems in C++ |
 | **Based in** | Jaipur, Rajasthan, India |
@@ -78,17 +78,17 @@ Zero-dependency Node.js 18+ CLI for switching between local work, personal, and 
 
 ---
 
-## External Open Source Contributions (53+ Merged PRs)
+## External Open Source Contributions (55+ Merged PRs)
 
 | Ecosystem | Repositories | Merged Highlights |
 |---|---|---|
 | **Python / Bindgen** | `DiegoCraft26/blood-bindgen` | **20+ merged PRs** (Doxygen comment parsing, header diagnostics, test coverage) |
 | **Rust** | `anistark/orion-core` | **2 merged PRs** (backend docs, HTTP backend test suite & formatting) |
-| **Go / TS / DevOps** | `shipkeepdev/shipkeep`, `Viren070/AIOStreams`, `freeCodeCamp/freeCodeCamp`, `HeyPuter/puter` | **6 merged PRs** (config diffs, schema boundary fixtures, CLI cancellation tests) |
+| **Go / TS / DevOps** | `shipkeepdev/shipkeep`, `diasso-dev/diasso-scan`, `Viren070/AIOStreams`, `freeCodeCamp/freeCodeCamp`, `HeyPuter/puter` | **7 merged PRs** (config diffs, schema boundary fixtures, CLI cancellation tests) |
 | **AI / Voice / Video** | `livekit/agents`, `arc53/DocsGPT`, `Huanshere/VideoLingo` | **4 merged PRs** (agent runtime, docs, video pipeline fixes) |
-| **Python / MCP & Tools** | `anjalisrgi/mcp-doctor`, `vshulcz/deja-vu`, `holt-oss/holt`, `shixiaozhong/VeloFiles`, `rolecraft-sh/rolecraft` | **7 merged PRs** (MCP diagnostics, CLI reliability, unit tests) |
+| **Python / Web / MCP** | `pallets-eco/flask-admin`, `anjalisrgi/mcp-doctor`, `vshulcz/deja-vu`, `holt-oss/holt`, `shixiaozhong/VeloFiles`, `rolecraft-sh/rolecraft` | **8 merged PRs** (MCP diagnostics, CLI reliability, unit tests) |
 
-**Active PRs under review:** `TriliumNext/Trilium` (39k+ stars), `pallets-eco/flask-admin` (6k+ stars, 13/13 CI passing), `vyperlang/vyper` (5k+ stars), `browserbase/stagehand` (YC W24), `graphistry/pygraphistry` (all CI & coverage passing), `lisandro-flores/git-risk-gate` (SonarQube passed), `diasso-dev/diasso-scan`.
+**Active PRs under review:** `TriliumNext/Trilium` (39k+ stars),  `vyperlang/vyper` (5k+ stars), `browserbase/stagehand` (YC W24), `graphistry/pygraphistry` (all CI & coverage passing), `lisandro-flores/git-risk-gate` (SonarQube passed).
 
 ---
 
@@ -154,7 +154,7 @@ Worked on frontend development with **modern JavaScript and React-based tooling*
 ## Achievements & Certifications
 
 - **1st Place, College-level Hackathon** (January 2026) · AI Code Analyzer
-- **53+ Merged External OSS PRs** across Rust, Go, TypeScript, and Python/MCP
+- **55+ Merged External OSS PRs** across Rust, Go, TypeScript, and Python/MCP
 - **400+ DSA Problems** in C++ across LeetCode & GeeksforGeeks
 - **4,500+ GitHub Contributions**
 - **GirlScript Summer of Code 2025 Contributor** & **ELUSOC 2026 Participant**
